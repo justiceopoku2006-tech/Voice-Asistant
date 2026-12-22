@@ -1,0 +1,10 @@
+vosk
+sounddevice
+SpeechRecognition
+rapidfuzz
+pynput
+pystray
+pillow
+keyring
+psutil
+pywin32
